@@ -31,3 +31,6 @@ test('usuario inexistente devuelve 404', async ({ request }) => {
 
   expect(response.status()).toBe(404);
 });
+
+// Practica de Git: revisar cambios antes del commit 
+

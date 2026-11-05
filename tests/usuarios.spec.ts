@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 
 const usuariosEsperados = [
 
-  { id: 1, nombre: 'Angela QA' },
+  { id: 1, nombre: 'Leanne Graham' },
   { id: 2, nombre: 'Ervin Howell' },
 ];
 

@@ -2,9 +2,21 @@
 import { test, expect } from '@playwright/test';
 
 const usuariosEsperados = [
-
-  { id: 1, nombre: 'Leanne Graham' },
-  { id: 2, nombre: 'Ervin Howell' },
+  {
+    id: 1,
+    nombre: 'Leanne Graham',
+    correo: 'Sincere@april.biz'
+  },
+  {
+    id: 2,
+    nombre: 'Ervin Howell',
+    correo: 'Shanna@melissa.tv'
+  },
+  {
+    id: 3,
+    nombre: 'Clementine Bauch',
+    correo: 'Nathan@yesenia.net'
+  },
 ];
 
 for (const esperado of usuariosEsperados) {
@@ -19,9 +31,7 @@ for (const esperado of usuariosEsperados) {
 
     expect(usuario.id).toBe(esperado.id);
     expect(usuario.name).toBe(esperado.nombre);
-    expect(usuario.email).toBe(
-      esperado.id === 1 ? 'Sincere@april.biz' : 'Shanna@melissa.tv'
-    );
+    expect(usuario.email).toBe(esperado.correo);
   });
 }
 

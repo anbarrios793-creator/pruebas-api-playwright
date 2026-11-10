@@ -17,6 +17,11 @@ const usuariosEsperados = [
     nombre: 'Clementine Bauch',
     correo: 'Nathan@yesenia.net'
   },
+  { 
+    id: 4,
+    nombre: 'Patricia Lebsack',
+    correo: 'Julianne.OConner@kory.org'
+  },
 ];
 
 for (const esperado of usuariosEsperados) {

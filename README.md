@@ -1,12 +1,12 @@
-# Pruebas API con Playwright
+Pruebas API con Playwright
 
-## Descripción
+ Descripción
 
-Proyecto de aprendizaje de QA Automation enfocado en realizar pruebas automatizadas de API utilizando Playwright y TypeScript.
+Proyecto de aprendizaje de QA Automation enfocado en realizar pruebas automatizadas de API utilizando Playwright y TypeScript
 
-Se utiliza JSONPlaceholder como servidor público para practicar solicitudes HTTP y validar respuestas.
+Se utiliza JSONPlaceholder como servidor público para practicar solicitudes HTTP y validar respuestas
 
-## Tecnologías utilizadas
+ Tecnologías utilizadas
 
 - Playwright
 - TypeScript
@@ -14,7 +14,7 @@ Se utiliza JSONPlaceholder como servidor público para practicar solicitudes HTT
 - Git y GitHub
 - JSONPlaceholder
 
-## Instalación
+Instalación
 
 Clonar el repositorio:
 
@@ -34,7 +34,7 @@ Instalar las dependencias:
 npm install
 ```
 
-## Ejecución de pruebas
+Ejecución de pruebas
 
 Ejecutar todas las pruebas:
 
@@ -48,7 +48,7 @@ Ejecutar únicamente las pruebas de usuarios:
 npx playwright test tests/usuarios.spec.ts
 ```
 
-## Objetivo del proyecto
+Objetivo del proyecto
 
 - Practicar pruebas automatizadas de API.
 - Validar códigos de estado HTTP.
@@ -56,8 +56,8 @@ npx playwright test tests/usuarios.spec.ts
 - Utilizar aserciones con Playwright.
 - Aplicar Git y GitHub en un proyecto de QA.
 
-## Autora
+ Autora
 
-Angela Barrios
+Angela Barrios :D
 
 

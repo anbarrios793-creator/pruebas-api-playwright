@@ -7,7 +7,7 @@ Proyecto de aprendizaje de QA Automation enfocado en realizar pruebas automatiza
 Se utiliza JSONPlaceholder como servidor público para practicar solicitudes HTTP y validar respuestas
 
  Tecnologías utilizadas
- hdhfhfh
+ 
 - Playwright
 - TypeScript
 - Node.js
